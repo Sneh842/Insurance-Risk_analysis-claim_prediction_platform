@@ -1,0 +1,17 @@
+version: '3.8'
+
+services:
+  insurance_app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: insurance_risk_platform
+    ports:
+      - "8501:8501"
+    environment:
+      - GROQ_API_KEY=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
+      - PYTHONPATH=/app
+    volumes:
+      - ./data:/app/data
+      - ./models:/app/models
+    restart: unless-stopped

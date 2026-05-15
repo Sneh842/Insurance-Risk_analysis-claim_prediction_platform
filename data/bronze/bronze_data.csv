@@ -10014,3 +10014,8 @@ row_id,ID,AGE,GENDER,RACE,DRIVING_EXPERIENCE,EDUCATION,INCOME,CREDIT_SCORE,VEHIC
 10013,999989,16-25,male,majority,0-9y,none,poverty,0.5,1,before 2015,0,0,10238,12000.0,sedan,0,0,0,0,2026-03-15 00:32:12,manual_form
 10014,999990,16-25,male,majority,10-19y,none,poverty,0.5,1,before 2015,0,0,10238,12000.0,sedan,4,2,0,0,2026-03-15 00:41:37,manual_form
 10015,999991,65+,male,minority,0-9y,none,upper class,0.5,0,before 2015,0,0,10238,12000.0,sedan,0,0,0,0,2026-03-14 21:58:05,manual_form
+10016,999992,16-25,male,majority,0-9y,none,poverty,0.5,1,before 2015,0,0,10238,12000.0,sedan,0,0,0,0,2026-03-15 02:38:48,manual_form
+10017,999993,26-39,female,majority,0-9y,none,poverty,0.5,1,after 2015,0,0,10238,12000.0,sedan,3,2,2,0,2026-03-15 02:47:24,manual_form
+10018,999994,16-25,male,majority,0-9y,none,poverty,0.5,1,before 2015,0,0,10238,12000.0,sedan,0,0,0,0,2026-03-15 02:57:51,manual_form
+10019,999995,40-64,male,majority,0-9y,university,poverty,0.5,1,after 2015,0,0,10238,12000.0,sedan,3,1,0,0,2026-03-15 03:03:39,manual_form
+10020,999996,16-25,male,majority,0-9y,none,poverty,0.43,1,before 2015,0,0,10238,12000.0,sedan,4,3,2,0,2026-03-16 19:31:04,manual_form

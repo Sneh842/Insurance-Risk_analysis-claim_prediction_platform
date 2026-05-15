@@ -5,7 +5,7 @@ echo " Kenexai Hackathon 2k26"
 echo " Starting Docker container..."
 echo "================================"
 
-export GROQ_API_KEY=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
+export GROQ_API_KEY=YOUR_API_KEY
 
 echo "Checking Docker is running..."
 if ! docker info > /dev/null 2>&1; then

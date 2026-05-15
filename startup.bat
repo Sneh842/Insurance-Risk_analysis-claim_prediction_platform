@@ -5,7 +5,7 @@ echo  Kenexai Hackathon 2k26
 echo  Starting Docker container...
 echo ================================
 
-set GROQ_API_KEY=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
+set GROQ_API_KEY=YOUR_API_KEY
 
 echo Checking Docker is running...
 docker info > nul 2>&1

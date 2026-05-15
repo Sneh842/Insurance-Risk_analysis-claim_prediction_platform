@@ -9,7 +9,7 @@ services:
     ports:
       - "8501:8501"
     environment:
-      - GROQ_API_KEY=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
+      - GROQ_API_KEY=YOUR_API_KEY
       - PYTHONPATH=/app
     volumes:
       - ./data:/app/data
